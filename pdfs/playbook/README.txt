@@ -1,0 +1,9 @@
+Place these seven files here. Use the exact capitalization and underscores.
+
+Delterra_Waste_Mgt_Playbook.pdf
+Delterra_Source_Separation_Guide.pdf
+Delterra_Collection_Guide.pdf
+Delterra_Offtake_Guide.pdf
+Delterra_Strategy_Budget_Guide.pdf
+Delterra_Policies_Guide.pdf
+Delterra_Capabilities_Partnerships_Guide.pdf
